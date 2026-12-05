@@ -1,0 +1,43 @@
+{
+  "sno": "4294901763",
+  "ids_dev": "",
+  "pkts_program": {
+    "id_pro": 33,
+    "property_pro": {
+      "gray": 4,
+      "height": 128,
+      "width": 96,
+      "play_loop": 1,
+      "send_gif_src": 1,
+      "time_sync_ex": 0,
+      "type_color": 3,
+      "type_pro": 0
+    },
+    "list_region": [
+      {
+        "info_pos": {
+          "h": 128,
+          "w": 96,
+          "x": 0,
+          "y": 0
+        },
+        "list_item": [
+          {
+            "data_save": 0,
+            "info_animate": {
+              "model_normal": 1,
+              "speed": 1,
+              "time_stay": 3
+            },
+            "info_border": {
+              "fixed_value": 0,
+              "type": "fixed"
+            },
+            "type_item": "graphic",
+            "zip_bmp": "NpAAAHic7dmxDcIwEIbRsAUjZIIMQM8OjMIILMkcYAFVikiJHfTLeU++6ppP1/pynR7Dx1RmLHMrcy9zGs7fxW8PAAAAAAAAAAAAAPB6Nntdcp9l7rPMfQAAAAAAAABgJuejPKdkbdIfwnJKtiXtGpZTUpO0U1hOSX1S87CcksyqnJLMqpySzKqcksyqnJJWYR2X1Id1X1ITdpCSbWGHKgEAAAAAAAAAAAAAAICZNxqDMZE="
+          }
+        ]
+      }
+    ]
+  }
+}
